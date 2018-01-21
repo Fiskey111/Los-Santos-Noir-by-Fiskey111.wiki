@@ -7,5 +7,5 @@
 ### Dialogue
 ### Interrogation
 Contains all text lines of an interrogation with an information on an expected answer (aka truth).
-### Scenes
+### Scene
 Defines static elements of a stage, eg. ambient peds, vehicles, objects. A scene behavior can vary and it depends on an implementation.
