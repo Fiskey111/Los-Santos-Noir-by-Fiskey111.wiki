@@ -1,0 +1,3 @@
+## Description
+The file contains definitions of all stages of a case. Each stage is supposed to have a unique ID which is used to create a proper stages list in CaseData.xml definition file. A definition of a stage contains multiple fields that describe all necessary parameters to create an in-game environment. Some of the entries store values and some keys aka IDs which are used by the mod to find resources in other files. That happens eg. with pieces of evidence or peds.
+## Structure
