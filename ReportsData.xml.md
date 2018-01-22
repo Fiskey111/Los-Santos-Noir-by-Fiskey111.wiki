@@ -1,5 +1,5 @@
 ## Description
-A report contains information from coroner, medical examiner, evidence analysis etc. Definitions of those entities contain ReportID entry which refers to one of the reports defined in ReportsData.xml. Reports can be read via terminal when they are unlocked by player's action (talking to a coroner, ME, receiving a requested evidence analysis). You can use `{n}` to put a new line.
+A report contains information from coroner, medical examiner, evidence analysis etc. Definitions of those entities contain ReportID entry which refers to one of the reports defined in ReportsData.xml. In-game reports can be read via terminal when they are unlocked by player's action (talking to a coroner, ME, receiving a requested evidence analysis). You can use `{n}` to put a new line.
 ## Structure
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
