@@ -1,4 +1,5 @@
 ## Decription
+SceneData contains data of background elements of a stage. A scene can contain peds, vehicles or objects. One can customize those elements by applying scenarios or animations to peds, defining if a vehicle is supposed to have it's emergency lights off etc. There are different types of a scene, you can decide if you want to create an ordinary static scene (entities are statically placed) or make use of a dynamic scene with entities moving on predefined paths.
 ## Structure
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
