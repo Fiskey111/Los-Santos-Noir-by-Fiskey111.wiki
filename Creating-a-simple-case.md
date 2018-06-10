@@ -165,3 +165,18 @@ When you have all components prepared you may create a stage definition.
   </StageData>
 </ArrayOfStageData>
 ```
+## Creating a case definition
+A case definition contains basic data of a case.
+```
+<?xml version="1.0" encoding="utf-8"?>
+<CaseData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <ID>demoCase</ID>
+    <Name>A simple demo case</Name>
+	<City>Los Santos</City>
+	<Address></Address>
+    <Stages>
+        <string>csi</string>
+        <string>me</string>
+    </Stages>
+</CaseData>
+```
