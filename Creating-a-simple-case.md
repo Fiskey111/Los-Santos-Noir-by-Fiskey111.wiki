@@ -31,3 +31,45 @@ Dialogs and interrogations play key-role in creating an attractive story. Make s
   </DialogData>
 </ArrayOfDialogData>
 ```
+### Interrogations
+Writing an interrogation is a little bit harder as you have to prepare a couple of different dialog lines for every question plus to define which answer is considered correct. Our interrogation system is inspired by LA Noir.
+```
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfInterrogationData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<InterrogationData>
+		<ID>inter_diplomat</ID>
+		<Lines>
+			<!--1ST-->
+			<InterrogationLineData>
+				<Question>
+					<string></string>
+				</Question>
+				<Answer>
+					<string></string>
+				</Answer>
+
+				<CorrectAnswer>Truth</CorrectAnswer>
+				
+				<PlayerResponseTruth>
+					<string></string>
+				</PlayerResponseTruth>
+				<InterrogeeReactionTruth>
+					<string></string>
+				</InterrogeeReactionTruth>
+				
+				<PlayerResponseDoubt>
+					<string></string>
+				</PlayerResponseDoubt>
+				<InterrogeeReactionDoubt>
+					<string></string>
+				</InterrogeeReactionDoubt>
+				
+				<PlayerResponseLie>
+					<string></string>
+				</PlayerResponseLie>
+				<InterrogeeReactionLie>
+					<string></string>
+				</InterrogeeReactionLie>
+	</InterrogationLineData>
+</ArrayOfInterrogationData>
+```
