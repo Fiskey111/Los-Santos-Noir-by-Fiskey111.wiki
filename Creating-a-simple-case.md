@@ -78,6 +78,7 @@ Writing an interrogation is a little bit harder as you have to prepare a couple 
 Reports are documents produced by services like EMS and coroner. You might review them via a terminal at the station house.
 
 ## Scene
+A scene contains all background elements like vehicles, peds, objects which does not play any active role in your case. When defining a scene object you might customize it's properties.
 
 ## Composing a complete stage definition
 When you have all components prepared you may create a stage definition.
