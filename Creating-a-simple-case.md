@@ -15,3 +15,19 @@ We want to create a simple homicide case with only two stages: CSI and medical e
 You might use CoordSaverV to collect coords for your new case.
 
 ## Writing dialogs and interrogations
+Dialogs and interrogations play key-role in creating an attractive story. Make sure your texts explain necessary aspects of your case to a player and, in the same time, leave some space for investigative activities. Technical details are the simplest part.
+### Dialogs
+```
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfDialogData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <DialogData>
+    <ID>dial_officer_1</ID>
+    <Dialog>
+      <string>[You] Steve, what we got?</string>
+      <string>[1st Officer] This one is gonna be big...</string>
+      <string>...</string>
+//and so on
+    </Dialog>
+  </DialogData>
+</ArrayOfDialogData>
+```
