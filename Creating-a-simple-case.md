@@ -6,7 +6,8 @@ We want to create a simple homicide case with only two stages: CSI and medical e
 1. CSI:
  * coordinates for a victim, first officer, witness, evidence, scene elements (vehicles, other cops etc.), EMS and coroner dispatch locations,
  * dialog with the first officer, EMS and coroner,
- * interrogation for a witness.
+ * interrogation for a witness,
+ * reports for EMS and coroner.
 2.  ME:
  * dialog with a medical examiner.
 
@@ -72,4 +73,94 @@ Writing an interrogation is a little bit harder as you have to prepare a couple 
 				</InterrogeeReactionLie>
 	</InterrogationLineData>
 </ArrayOfInterrogationData>
+```
+## Reports
+Reports are documents produced by services like EMS and coroner. You might review them via a terminal at the station house.
+
+## Scene
+
+## Composing a complete stage definition
+When you have all components prepared you may create a stage definition.
+```
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfStageData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+
+  <!--CSI======================================================-->
+  <StageData>
+    <ID>csi</ID>
+    <StageType>CSI</StageType>
+    <Name>Crime scene</Name>
+    <SceneID>scene_csi</SceneID>
+	
+    <DelayMinSeconds>11</DelayMinSeconds>
+    <DelayMaxSeconds>12</DelayMaxSeconds>
+
+    <CallNotification>
+	    <TextureDic>3dtextures</TextureDic>
+	    <TextureName>mpgroundlogo_cops</TextureName>
+	    <Title>New call!</Title>
+	    <Subtitle>Crastenburg Hotel</Subtitle>
+	    <Text>Respond to person shot, ~y~Crastenburg Hotel~s~. Press ~y~Y~s~ to accept the call.</Text>
+    </CallNotification>
+
+    <CallAreaRadius>80</CallAreaRadius>
+    
+    <CallBlip>
+      <Radius>100</Radius>
+      <Color>Yellow</Color>
+        <Position>
+          <X>444.238831</X>
+          <Y>255.1352</Y>
+          <Z>103.209763</Z>
+	</Position>
+    </CallBlip>
+    
+    <CallPosition>
+     <X>444.238831</X>
+          <Y>255.1352</Y>
+          <Z>103.209763</Z>
+    </CallPosition>
+    
+    <PlaySoundClosingIn>true</PlaySoundClosingIn>
+	
+	<Resources>	
+		<ResourceData>
+			<Name>csi_victim</Name>
+			<ResType>DeadBodyData</ResType>
+			<ID>vic_1</ID>
+		</ResourceData>
+
+		<ResourceData>
+			<Name>csi_first_officer</Name>
+			<ResType>FirstOfficerData</ResType>
+			<ID>officer_1</ID>
+		</ResourceData>
+
+		<ResourceData>
+			<Name>csi_coroner</Name>
+			<ResType>CoronerData</ResType>
+			<ID>coroner</ID>
+        </ResourceData>
+
+		<ResourceData>
+			<Name>csi_ems</Name>
+			<ResType>EMSData</ResType>
+			<ID>ems_1</ID>
+        </ResourceData>
+		
+		<ResourceData>
+        <Name></Name>
+		<ResType>ObjectData</ResType>
+        <ID>csi_gun</ID>
+      </ResourceData>
+	  
+	</Resources>
+    <NextScripts>
+      <Set>
+        <string>boss_cityhall</string>
+      </Set>
+    </NextScripts>
+    
+  </StageData>
+</ArrayOfStageData>
 ```
